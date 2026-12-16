@@ -1,0 +1,6 @@
+{
+  "name": "YUUSUF DECOR",
+  "description": "Luxury black and gold home decor, LED lighting, mini projectors, wall art, frames, artificial flowers, pillows, and interior accessories in English and Somali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
